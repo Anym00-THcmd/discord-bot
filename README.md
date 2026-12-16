@@ -84,7 +84,7 @@ Moderation commands use Discord permissions. Normal members cannot run them unle
 - For reliable YouTube playback on VPS:
   - latest `yt-dlp[default]`
   - Deno installed for YouTube JavaScript challenge solving
-  - optional `cookies.txt` when YouTube blocks the VPS IP
+  - optional `cookies.txt` send custom cookies while accessing web
 
 ## Discord Developer Portal Setup
 
